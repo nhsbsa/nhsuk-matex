@@ -13,8 +13,8 @@
     "axios": "^1.13.5",
     "convert-excel-to-json": "^1.7.0",
     "ls": "^1.0.0",
-    "nhsuk-frontend": "^10.6.0",
-    "nhsuk-prototype-kit": "^8.5.1",
+    "nhsuk-frontend": "^10.7.2",
+    "nhsuk-prototype-kit": "^8.6.0",
     "scripts": "^0.1.0"
   },
   "engines": {
