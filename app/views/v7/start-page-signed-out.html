@@ -21,7 +21,7 @@
   <div class="nhsuk-grid-row">
     <div class="nhsuk-grid-column-two-thirds">
       
-      <h1>Apply for a maternity exemption</h1>
+      <h1>Apply for a maternity exemption certificate</h1>
     </div>
   
 
@@ -35,13 +35,33 @@
     </h1>-->
 
    
-    <p class="nhsuk-caption-l nhsuk-u-margin-bottom-4">If you are a midwife, GP or healthcare professional registered to use this online service, you can apply for a maternity exemption on behalf of expectant or new mothers.</p>
-    <p>A maternity exemption certificate entitles the mother to free prescriptions: 
-        <ul>
-         <li>while pregnant</li>
-         <li>for 12 months after the birth of the child</li>
-        </ul>
-       </p>
+    <p class="nhsuk-caption-l nhsuk-u-margin-bottom-4">If you have registered, you can use this service to apply for a maternity exemption certificate for an expectant or new mother.</p>
+   
+    {{ list({
+  heading: "Do",
+  icon: "tick",
+  items: [
+    {
+      text: "Apply as soon as you know your patient is pregnant. If the child’s expected due date changes, the exemption certificate tells your patient how to tell us about the change"
+    },
+    {
+      text: "You can apply as long as your patient is pregnant or has given birth within the last year. They do not need to be with you when you apply. "
+    },
+    {
+      text: "If possible, ask your patient if they prefer to get their certifiate by email immediately or by post (which can take up to 10 working days to arrive)."
+    }
+  ]
+}) }}
+
+{{ list({
+  heading: "Don't",
+  icon: "cross",
+  items: [
+    {
+      text: "Do not apply again if the due date changes. The exemption certificate tells your patient how to tell us about changes."
+    }
+  ]
+}) }}
 
 
        <h2 class="nhsuk-heading-l">Before you start</h2>
@@ -67,11 +87,11 @@
       </summary>
       <div class="nhsuk-details__text">
     
-        <p>You'll need to register to use this service before you can sign in. You can <a href="/v7/register/start">register online</a>.</p>
+        <p>You must <a href="/v7/register/start">register online</a>.</p>
 
-        <p>If you have already registered but cannot sign in it may be because your email no longer meets the <a href="https://digital.nhs.uk/services/nhsmail/the-secure-email-standard">secure email standard</a>. You can check this with your IT department.</p>
+        <p>If you have registered but cannot sign in, ask your IT department if your email meets the <a href="https://digital.nhs.uk/services/nhs.net-connect/the-secure-email-standard">secure email standard</a>.</p>
 
-        <p>If you cannot use the digital service you can still issue maternity exemption certificates by submitting an <a href="https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-03847/en-us">FW8 application form</a>.</p>
+        <p>If you cannot apply online, you can send a paper <a href="https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-03847/en-us">application (form FW8)</a> instead.</p>
     
       </div>
     </details>
