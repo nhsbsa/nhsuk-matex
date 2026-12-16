@@ -10,7 +10,7 @@
 
 <!-- Set the page title inside the pageTitle block -->
 {% block pageTitle %}
-  {{ serviceName }}
+{{ serviceName }}
 {% endblock %}
 
 <!-- Your page content goes inside the content block -->
@@ -18,97 +18,105 @@
 {% block content %}
 
 
-  <div class="nhsuk-grid-row">
-    <div class="nhsuk-grid-column-two-thirds">
-      
-      <h1>Apply for a maternity exemption certificate</h1>
-    </div>
-  
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-grid-column-two-thirds">
 
-<div class="nhsuk-width-container">
-  <div class="nhsuk-grid-row nhsuk-u-margin-right-6">
-    <div class="nhsuk-grid-column-two-thirds nhsuk-u-padding-top-0 nhsuk-u-margin-right-6">
+    <h1>Apply for a maternity exemption certificate</h1>
+  </div>
 
-    <!-- Change the page title here 
+
+  <div class="nhsuk-width-container">
+    <div class="nhsuk-grid-row nhsuk-u-margin-right-6">
+      <div class="nhsuk-grid-column-two-thirds nhsuk-u-padding-top-0 nhsuk-u-margin-right-6">
+
+        <!-- Change the page title here 
     <h1>
       Register to issue maternity exemption certificates 
     </h1>-->
 
-   
-    <p class="nhsuk-caption-l nhsuk-u-margin-bottom-4">If you have registered, you can use this service to apply for a maternity exemption certificate for an expectant or new mother.</p>
-   
-    {{ list({
-  heading: "Do",
-  icon: "tick",
-  items: [
-    {
-      text: "Apply as soon as you know your patient is pregnant. If the child’s expected due date changes, the exemption certificate tells your patient how to tell us about the change"
-    },
-    {
-      text: "You can apply as long as your patient is pregnant or has given birth within the last year. They do not need to be with you when you apply. "
-    },
-    {
-      text: "If possible, ask your patient if they prefer to get their certifiate by email immediately or by post (which can take up to 10 working days to arrive)."
-    }
-  ]
-}) }}
 
-{{ list({
-  heading: "Don't",
-  icon: "cross",
-  items: [
-    {
-      text: "Do not apply again if the due date changes. The exemption certificate tells your patient how to tell us about changes."
-    }
-  ]
-}) }}
+        <p class="nhsuk-caption-l nhsuk-u-margin-bottom-4">If you have registered, you can use this service to apply for
+          a maternity exemption certificate for an expectant or new mother.</p>
+
+        {{ list({
+        heading: "Do",
+        icon: "tick",
+        items: [
+        {
+        text: "Apply as soon as you know your patient is pregnant. If the child’s expected due date changes, the
+        exemption certificate tells your patient how to tell us about the change"
+        },
+        {
+        text: "You can apply as long as your patient is pregnant or has given birth within the last year. They do not
+        need to be with you when you apply. "
+        },
+        {
+        text: "If possible, ask your patient if they prefer to get their certifiate by email immediately or by post
+        (which can take up to 10 working days to arrive)."
+        }
+        ]
+        }) }}
+
+        {{ list({
+        heading: "Don't",
+        icon: "cross",
+        items: [
+        {
+        text: "Do not apply again if the due date changes. The exemption certificate tells your patient how to tell us
+        about changes."
+        }
+        ]
+        }) }}
 
 
-       <h2 class="nhsuk-heading-l">Before you start</h2>
+        <h2 class="nhsuk-heading-l">Before you start</h2>
 
 
-       <p>You'll need the mother's:
-        <ul><li>date of birth</li>
-         <li>NHS number</li>
-         <li>due or birth date of their child</li>
-         <li>email or postal address </li>
+        <p>You'll need the mother's:
+        <ul>
+          <li>date of birth</li>
+          <li>NHS number</li>
+          <li>due or birth date of their child</li>
+          <li>email or postal address </li>
         </ul>
-       </p>
+        </p>
 
-       
 
-     <a class="nhsuk-button" type="submit" href="/v7/microsoft-login">Sign in</a>
 
-     <details class="nhsuk-details">
-      <summary class="nhsuk-details__summary">
-        <span class="nhsuk-details__summary-text">
-          Problems signing in
-        </span>
-      </summary>
-      <div class="nhsuk-details__text">
-    
-        <p>You must <a href="/v7/register/start">register online</a>.</p>
+        <a class="nhsuk-button" type="submit" href="/v7/microsoft-login">Sign in</a>
 
-        <p>If you have registered but cannot sign in, ask your IT department if your email meets the <a href="https://digital.nhs.uk/services/nhs.net-connect/the-secure-email-standard">secure email standard</a>.</p>
+        <details class="nhsuk-details">
+          <summary class="nhsuk-details__summary">
+            <span class="nhsuk-details__summary-text">
+              Problems signing in
+            </span>
+          </summary>
+          <div class="nhsuk-details__text">
 
-        <p>If you cannot apply online, you can send a paper <a href="https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-03847/en-us">application (form FW8)</a> instead.</p>
-    
+            <p>You must <a href="/v7/register/start">register online</a>.</p>
+
+            <p>If you have registered but cannot sign in, ask your IT department if your email meets the <a
+                href="https://digital.nhs.uk/services/nhs.net-connect/the-secure-email-standard">secure email
+                standard</a>.</p>
+
+            <p>If you cannot apply online, you can send a paper <a
+                href="https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-03847/en-us">application (form FW8)</a>
+              instead.</p>
+
+          </div>
+        </details>
+
+
       </div>
-    </details>
-     
-     
-</div>
 
 
-  <h2 class="col-heading heading-medium">Related links</h2>
-  <p><a href="https://www.nhsbsa.nhs.uk/check-if-youre-eligible-help" target="_blank">Check if the mother already has a valid exemption certificate</a></p>
-  <p><a href="https://faq.nhsbsa.nhs.uk/knowledgebase/category/?articlecategory=Maternity%20Exemption%20certificate&id=CAT-01281&parentid=" target="_blank"> More information about the maternity exemption service</a></p>
-  </div>
-
-
-
-
-  
+      <h2 class="col-heading heading-medium">Related links</h2>
+      <p><a href="https://www.nhsbsa.nhs.uk/check-if-youre-eligible-help" target="_blank">Check if the mother already
+          has a valid exemption certificate</a></p>
+      <p><a
+          href="https://faq.nhsbsa.nhs.uk/knowledgebase/category/?articlecategory=Maternity%20Exemption%20certificate&id=CAT-01281&parentid="
+          target="_blank"> More information about the maternity exemption service</a></p>
+    </div>
 
 
 
@@ -116,7 +124,12 @@
 
 
 
-      <!-- Deleted dummy data -->
 
 
-{% endblock %}
+
+
+
+    <!-- Deleted dummy data -->
+
+
+    {% endblock %}
